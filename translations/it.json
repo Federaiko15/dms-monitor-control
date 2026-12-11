@@ -1,0 +1,155 @@
+{
+    "Built-in display": {
+        "Built-in display": "Schermo integrato"
+    },
+    "Display change failed": {
+        "Display change failed": "Modifica dello schermo non riuscita"
+    },
+    "At least one display must stay on": {
+        "At least one display must stay on": "Almeno uno schermo deve restare acceso"
+    },
+    "Could not save the display configuration": {
+        "Could not save the display configuration": "Impossibile salvare la configurazione degli schermi"
+    },
+    "Display configuration saved": {
+        "Display configuration saved": "Configurazione degli schermi salvata"
+    },
+    "Displays": {
+        "Displays": "Schermi"
+    },
+    "Display configuration needs the niri compositor": {
+        "Display configuration needs the niri compositor": "La configurazione degli schermi richiede il compositor niri"
+    },
+    "%1 of %2 on": {
+        "%1 of %2 on": "%1 di %2 accesi"
+    },
+    "Turn screens off until next input": {
+        "Turn screens off until next input": "Spegni gli schermi fino al prossimo input"
+    },
+    "Rescan displays": {
+        "Rescan displays": "Aggiorna schermi"
+    },
+    "Open display settings": {
+        "Open display settings": "Apri impostazioni schermi"
+    },
+    "Keep this mode? Reverting in %1 s": {
+        "Keep this mode? Reverting in %1 s": "Mantenere questa modalità? Ripristino tra %1 s"
+    },
+    "Revert": {
+        "Revert": "Annulla"
+    },
+    "Keep": {
+        "Keep": "Mantieni"
+    },
+    "Only %1": {
+        "Only %1": "Solo %1"
+    },
+    "All displays": {
+        "All displays": "Tutti gli schermi"
+    },
+    "No displays detected": {
+        "No displays detected": "Nessuno schermo rilevato"
+    },
+    "Temporary until saved": {
+        "Temporary until saved": "Modifiche temporanee finché non salvi"
+    },
+    "Restore": {
+        "Restore": "Ripristina"
+    },
+    "Save": {
+        "Save": "Salva"
+    },
+    "Normal": {
+        "Normal": "Normale"
+    },
+    "Flipped": {
+        "Flipped": "Specchiato"
+    },
+    "Flipped 90°": {
+        "Flipped 90°": "Specchiato 90°"
+    },
+    "Flipped 180°": {
+        "Flipped 180°": "Specchiato 180°"
+    },
+    "Flipped 270°": {
+        "Flipped 270°": "Specchiato 270°"
+    },
+    "Off": {
+        "Off": "Spento"
+    },
+    "Resolution, scale and rotation": {
+        "Resolution, scale and rotation": "Risoluzione, scala e rotazione"
+    },
+    "Brightness": {
+        "Brightness": "Luminosità"
+    },
+    "Contrast": {
+        "Contrast": "Contrasto"
+    },
+    "No brightness control found for this display": {
+        "No brightness control found for this display": "Nessun controllo della luminosità trovato per questo schermo"
+    },
+    "Resolution": {
+        "Resolution": "Risoluzione"
+    },
+    "Refresh rate": {
+        "Refresh rate": "Frequenza di aggiornamento"
+    },
+    "Scale": {
+        "Scale": "Scala"
+    },
+    "Rotation": {
+        "Rotation": "Rotazione"
+    },
+    "Variable refresh rate": {
+        "Variable refresh rate": "Frequenza variabile (VRR)"
+    },
+    "Bar icon": {
+        "Bar icon": "Icona nella barra"
+    },
+    "Icon shown in the bar": {
+        "Icon shown in the bar": "Icona mostrata nella barra"
+    },
+    "Monitor": {
+        "Monitor": "Monitor"
+    },
+    "Display settings": {
+        "Display settings": "Impostazioni schermo"
+    },
+    "Screens": {
+        "Screens": "Schermi"
+    },
+    "Laptop and monitor": {
+        "Laptop and monitor": "Portatile e monitor"
+    },
+    "Show active displays": {
+        "Show active displays": "Mostra schermi attivi"
+    },
+    "Shows how many displays are on next to the icon": {
+        "Shows how many displays are on next to the icon": "Mostra accanto all'icona quanti schermi sono accesi"
+    },
+    "Scroll step": {
+        "Scroll step": "Passo della rotella"
+    },
+    "Brightness change per wheel notch on the bar icon": {
+        "Brightness change per wheel notch on the bar icon": "Variazione di luminosità per ogni scatto della rotella sull'icona"
+    },
+    "Mode change confirmation": {
+        "Mode change confirmation": "Conferma cambio modalità"
+    },
+    "A new resolution or refresh rate is reverted unless you keep it in time": {
+        "A new resolution or refresh rate is reverted unless you keep it in time": "Una nuova risoluzione o frequenza viene annullata se non la confermi in tempo"
+    },
+    "Disabled": {
+        "Disabled": "Disattivata"
+    },
+    "Advanced settings always open": {
+        "Advanced settings always open": "Impostazioni avanzate sempre aperte"
+    },
+    "Shows resolution, scale and rotation without pressing the tune button": {
+        "Shows resolution, scale and rotation without pressing the tune button": "Mostra risoluzione, scala e rotazione senza premere il pulsante di regolazione"
+    },
+    "Could not reach the display over DDC": {
+        "Could not reach the display over DDC": "Impossibile comunicare con lo schermo via DDC"
+    }
+}

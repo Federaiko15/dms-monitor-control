@@ -1,0 +1,15 @@
+{
+    "id": "monitorControl",
+    "name": "Monitor Control",
+    "description": "Per-display brightness, contrast, mode, scale, rotation, VRR and drag-to-arrange layout for niri, right from the bar.",
+    "version": "1.0.0",
+    "author": "federaiko",
+    "type": "widget",
+    "capabilities": ["dankbar-widget", "display", "brightness"],
+    "component": "./MonitorControl.qml",
+    "icon": "display_settings",
+    "settings": "./MonitorControlSettings.qml",
+    "requires_dms": ">=2.1.0",
+    "requires": ["niri"],
+    "permissions": ["settings_read", "settings_write", "process"]
+}
