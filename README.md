@@ -17,14 +17,6 @@ A [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) bar widg
 
 ## Install
 
-From DMS: **Settings → Plugins → Browse**, or:
-
-```sh
-dms plugins install monitorControl
-```
-
-Manually:
-
 ```sh
 git clone https://github.com/Federaiko15/dms-monitor-control ~/.config/dms/plugins/dms-monitor-control
 dms restart
