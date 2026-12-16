@@ -8,6 +8,9 @@ A [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) bar widg
 - apply changes live, then save them or roll back
 - power off all monitors
 
+<p>
+  <img src="screenshots/popout.png" width="450" alt="Monitor Control popout">
+</p>
 
 ## Requirements
 
